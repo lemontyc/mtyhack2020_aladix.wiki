@@ -1,6 +1,6 @@
 # Tools
 
-* [nodejs Windows] (https://nodejs.org/dist/v12.18.3/node-v12.18.3-x64.msi)
+* [nodejs Windows](https://nodejs.org/dist/v12.18.3/node-v12.18.3-x64.msi)
 * [Electron](https://www.electronjs.org/): GUI in desktop environment.
 * [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab) **Optional**
 
