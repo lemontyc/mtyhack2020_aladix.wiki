@@ -1,0 +1,9 @@
+# Tools
+
+* [nodejs Windows] (https://nodejs.org/dist/v12.18.3/node-v12.18.3-x64.msi)
+* [Electron](https://www.electronjs.org/): GUI in desktop environment.
+* [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab) **Optional**
+
+# Useful links
+* [Use Electron and python](https://www.techiediaries.com/python-electron-tutorial/#:~:text=js%2FElectron%20and%20Python%20is,communication%20and%20better%20error%20handling.)
+* 
