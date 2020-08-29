@@ -5,7 +5,7 @@
 3. [VS Code](https://code.visualstudio.com/)
 4. Clone  [mtyhack2020_aladix Repo](https://github.com/lemontyc/mtyhack2020_aladix/)
 5. Change to quickstart branck:https://github.com/lemontyc/mtyhack2020_aladix/tree/quickstart
-```
+```bash
 # Open terminal 
 cd GitHub\<Your mtyhack2020_aladix Repo>
 
