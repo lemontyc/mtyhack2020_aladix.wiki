@@ -3,7 +3,7 @@
 1. [nodejs Windows](https://nodejs.org/dist/v12.18.3/node-v12.18.3-x64.msi)
 2. [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab) **Optional**
 3. [VS Code](https://code.visualstudio.com/)
-4. Download  quickstart branch
+4. Download  [QS Repo](https://github.com/electron/electron-quick-start)
 
 
 * [Electron](https://www.electronjs.org/): GUI in desktop environment.
